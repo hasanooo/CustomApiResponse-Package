@@ -1,0 +1,6 @@
+@CustomApiResponse.ExampleApi_HostAddress = http://localhost:5031
+
+GET {{CustomApiResponse.ExampleApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,15 @@
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\bin\Debug\net9.0\CustomApiResponse.AspNetCore.deps.json
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\bin\Debug\net9.0\CustomApiResponse.AspNetCore.dll
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\bin\Debug\net9.0\CustomApiResponse.AspNetCore.pdb
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\bin\Debug\net9.0\CustomApiResponse.dll
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\bin\Debug\net9.0\CustomApiResponse.pdb
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.csproj.AssemblyReference.cache
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.AssemblyInfoInputs.cache
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.AssemblyInfo.cs
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.csproj.CoreCompileInputs.cache
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomAp.3DE1BD8A.Up2Date
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.dll
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\refint\CustomApiResponse.AspNetCore.dll
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\CustomApiResponse.AspNetCore.pdb
+D:\test package\SmartApiResponse\CustomApiResponse.ExampleApi\CustomApiResponse.AspNetCore\obj\Debug\net9.0\ref\CustomApiResponse.AspNetCore.dll

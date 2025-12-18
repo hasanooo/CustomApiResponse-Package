@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.exampleapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|solutionrelative:customapiresponse.exampleapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\helpers\\responsefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\models\\apiresponsemetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\models\\problemdetailsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FBB853-7B17-4793-BE27-BE7B9F5BD23B}|CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.aspnetcore\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11FBB853-7B17-4793-BE27-BE7B9F5BD23B}|CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj|solutionrelative:customapiresponse.aspnetcore\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.exampleapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|solutionrelative:customapiresponse.exampleapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11FBB853-7B17-4793-BE27-BE7B9F5BD23B}|CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.aspnetcore\\customapiresponse.aspnetcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11FBB853-7B17-4793-BE27-BE7B9F5BD23B}|CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj|solutionrelative:customapiresponse.aspnetcore\\customapiresponse.aspnetcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\messages\\defaultmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A099D0A5-38AF-125A-306D-2B64EB654E07}|..\\CustomApiResponse\\CustomApiResponse\\CustomApiResponse.csproj|d:\\test package\\smartapiresponse\\customapiresponse\\customapiresponse\\enums\\httpstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.exampleapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|solutionrelative:customapiresponse.exampleapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|d:\\test package\\smartapiresponse\\customapiresponse.exampleapi\\customapiresponse.exampleapi\\customapiresponse.exampleapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6C27AD78-8BA5-462B-8CA7-A785906A4A20}|CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj|solutionrelative:customapiresponse.exampleapi\\customapiresponse.exampleapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiResponseMetadata.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponseMetadata.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponseMetadata.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponseMetadata.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponseMetadata.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:09:44.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProblemDetailsModel.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ProblemDetailsModel.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ProblemDetailsModel.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ProblemDetailsModel.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ProblemDetailsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:09:40.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ControllerExtensions.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.AspNetCore\\Extensions\\ControllerExtensions.cs",
+              "RelativeDocumentMoniker": "CustomApiResponse.AspNetCore\\Extensions\\ControllerExtensions.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.AspNetCore\\Extensions\\ControllerExtensions.cs",
+              "RelativeToolTip": "CustomApiResponse.AspNetCore\\Extensions\\ControllerExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:08:18.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponse.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:04:58.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CustomApiResponse.ExampleApi\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CustomApiResponse.ExampleApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAswEoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:59:23.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseFactory.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Helpers\\ResponseFactory.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Helpers\\ResponseFactory.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Helpers\\ResponseFactory.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Helpers\\ResponseFactory.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:05:19.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CustomApiResponse.ExampleApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CustomApiResponse.ExampleApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-14T11:05:46.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DefaultMessages.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Messages\\DefaultMessages.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Messages\\DefaultMessages.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Messages\\DefaultMessages.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Messages\\DefaultMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:08:40.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HttpStatus.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Enums\\HttpStatus.cs",
+              "RelativeDocumentMoniker": "..\\CustomApiResponse\\CustomApiResponse\\Enums\\HttpStatus.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse\\CustomApiResponse\\Enums\\HttpStatus.cs",
+              "RelativeToolTip": "..\\CustomApiResponse\\CustomApiResponse\\Enums\\HttpStatus.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:08:24.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomApiResponse.AspNetCore.csproj",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj",
+              "RelativeDocumentMoniker": "CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj",
+              "RelativeToolTip": "CustomApiResponse.AspNetCore\\CustomApiResponse.AspNetCore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T08:07:44.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Program.cs",
+              "RelativeDocumentMoniker": "CustomApiResponse.ExampleApi\\Program.cs",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\Program.cs",
+              "RelativeToolTip": "CustomApiResponse.ExampleApi\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:58:00.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomApiResponse.ExampleApi.csproj",
+              "DocumentMoniker": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj",
+              "RelativeDocumentMoniker": "CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj",
+              "ToolTip": "D:\\test package\\SmartApiResponse\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj",
+              "RelativeToolTip": "CustomApiResponse.ExampleApi\\CustomApiResponse.ExampleApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T08:04:01.503Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
